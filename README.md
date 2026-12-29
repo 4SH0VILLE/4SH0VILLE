@@ -5,6 +5,6 @@
   <img src="https://komarev.com/ghpvc/?username=4SH0VILLE&label=jinlings&color=203027&style=plastic&base=1033" />
 </p><br><br>
 <p align="center">
-  <img src="under-the-greenlight-matthew-raynor.gif" width="300" height="150" alt="GIF">
+  <img src="under-the-greenlight-matthew-raynor.gif" width="300" height="190" alt="GIF">
 </p>
 
