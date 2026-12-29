@@ -15,5 +15,3 @@
 <p align="center">
   <img src="GOOD MORNING 😝 EVERYONE HAVE A GREAT DAY 👊🏻👊🏻🔥🔥🔥 Rise n grind 🙏.jpg" width="300">
 
-</p><br><br>
-W mariah, fae, mimi, pearl, ski, sand, val, cael, ovan, and others i love u lot 
